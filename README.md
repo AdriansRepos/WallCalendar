@@ -135,12 +135,26 @@ pictures/
 
 ```text
 WallCalendar/
+├── Assets/
+│   ├── stranka_kalendare.png
+│   ├── stranka_obrazku.png
+│   └── tvorba_kalendare.png
+├── pictures/
+│   ├── 00.jpg
+│   ├── 01.jpg
+│   ├── 02.jpg
+│   ├── ...
+│   ├── 12.jpg
+│   └── 99.jpg
 ├── CalendarLogic.cs
 ├── Program.cs
+├── WallCalendar.csproj
 ├── holidays.txt
 ├── names.txt
 ├── events.txt
-└── pictures/
+├── NuGet.Config
+├── README.md
+└── WallCalendar.sln
 ```
 
 ### Odpovědnost jednotlivých částí
@@ -426,12 +440,26 @@ pictures/
 
 ```text
 WallCalendar/
+├── Assets/
+│   ├── stranka_kalendare.png
+│   ├── stranka_obrazku.png
+│   └── tvorba_kalendare.png
+├── pictures/
+│   ├── 00.jpg
+│   ├── 01.jpg
+│   ├── 02.jpg
+│   ├── ...
+│   ├── 12.jpg
+│   └── 99.jpg
 ├── CalendarLogic.cs
 ├── Program.cs
+├── WallCalendar.csproj
 ├── holidays.txt
 ├── names.txt
 ├── events.txt
-└── pictures/
+├── NuGet.Config
+├── README.md
+└── WallCalendar.sln
 ```
 
 ### Responsibilities of Individual Components
