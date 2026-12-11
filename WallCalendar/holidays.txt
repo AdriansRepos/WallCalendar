@@ -1,0 +1,15 @@
+# Month	Day	Name
+# Pohyblivé svátky (Velký pátek, Velikonoční pondělí) se počítají v programu, zde jsou jen svátky s pevným datem.
+1	1	Nový rok
+1	1	Den obnovy českého státu
+5	1	Svátek práce
+5	8	Den vítězství
+7	5	Den slovanských věrozvěstů Cyrila a Metoděje
+7	6	Den upálení Mistra Jana Husa
+9	28	Den české státnosti
+10	28	Vznik samostatného československého státu
+11	17	Den boje za svobodu a demokracii
+12	24	Štědrý den
+12	25	1. svátek vánoční
+12	26	2. svátek vánoční
+12	31	Silvestr

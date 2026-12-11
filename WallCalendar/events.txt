@@ -1,0 +1,7 @@
+# Month Day     Event description
+1	1	Event kolidující se státním svátkem
+6	30	Manželka narozeniny
+7	1	Výročí svatby
+7	31	Můj malý event
+8	1	Ty a tvé radosti
+1	10	Jiný event
