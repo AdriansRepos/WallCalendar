@@ -93,9 +93,11 @@ public class CalendarLogic : IDocument
         var easterMonday = easterSunday.AddDays(1);
 
         string goodFridayName = lang == "sk" ? "Veľký piatok" : "Velký pátek";
+        string easterSundayName = lang == "sk" ? "Veľkonočná nedeľa" : "Boží hod velikonoční";
         string easterMondayName = lang == "sk" ? "Veľkonočný pondelok" : "Velikonoční pondělí";
 
         yield return new CalendarItem(goodFriday.Month, goodFriday.Day, goodFridayName);
+        yield return new CalendarItem(easterSunday.Month, easterSunday.Day, easterSundayName);
         yield return new CalendarItem(easterMonday.Month, easterMonday.Day, easterMondayName);
     }
 
