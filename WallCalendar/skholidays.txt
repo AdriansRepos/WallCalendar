@@ -1,0 +1,18 @@
+# Month	Day	Name
+# Pohyblivé sviatky (Veľký piatok, Veľkonočný pondelok) sa počítajú v programe, tu sú len sviatky s pevným dátumom.
+1	1	Nový rok
+1	1	Deň vzniku Slovenskej republiky
+1	6	Zjavenie Pána (Traja králi)
+5	1	Sviatok práce
+5	8	Deň víťazstva nad fašizmom
+7	5	Sviatok svätého Cyrila a svätého Metoda
+8	29	Výročie Slovenského národného povstania
+9	1	Deň Ústavy Slovenskej republiky
+9	15	Sedembolestná Panna Mária
+10	28	Deň vzniku samostatného česko-slovenského štátu
+11	1	Sviatok všetkých svätých
+11	17	Deň boja za slobodu a demokraciu
+12	24	Štedrý deň
+12	25	Prvý sviatok vianočný
+12	26	Druhý sviatok vianočný
+12	31	Silvester
