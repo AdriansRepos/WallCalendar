@@ -106,20 +106,20 @@ public class CalendarLogic : IDocument
     /// </summary>
     private static DateOnly GetEasterSunday (int year)
     {
-        int a = year % 19;
-        int b = year / 100;
-        int c = year % 100;
-        int d = b / 4;
-        int e = b % 4;
-        int f = (b + 8) / 25;
-        int g = (b - f + 1) / 3;
-        int h = (19 * a + b - d - g + 15) % 30;
-        int i = c / 4;
-        int k = c % 4;
-        int l = (32 + 2 * e + 2 * i - h - k) % 7;
-        int m = (a + 11 * h + 22 * l) / 451;
-        int month = (h + l - 7 * m + 114) / 31;
-        int day = (h + l - 7 * m + 114) % 31 + 1;
+        int a = year % 19;                 // The remainder after division by 19; it determines the position of the year within the 19-year lunar cycle.
+        int b = year / 100;                // The number of the century.
+        int c = year % 100;                // A year within a century—that is, the remainder after division by 100.
+        int d = b / 4;                     // Number of century leap corrections.
+        int e = b % 4;                     // The remainder of the century, in groups of four centuries.
+        int f = (b + 8) / 25;              // Correction of the Gregorian calendar for lunar calculation.
+        int g = (b - f + 1) / 3;           // Further correction of the lunar cycle by century.
+        int h = (19 * a + b - d - g + 15) % 30; // It determines the approximate date of the ecclesiastical full moon, which is used to find the date of Easter.
+        int i = c / 4;                     // The number of leap years within a century.
+        int k = c % 4;                     // The remaining years in groups of four.
+        int l = (32 + 2 * e + 2 * i - h - k) % 7; // Correction for the day of the week; helps find the following Sunday.
+        int m = (a + 11 * h + 22 * l) / 451; // An exceptional correction for rare cases where the basic calculation would yield an incorrect date.
+        int month = (h + l - 7 * m + 114) / 31; // Resulting month: 3 means March, 4 means April.
+        int day = (h + l - 7 * m + 114) % 31 + 1; // Day of the month; +1 converts the remainder of the division to regular day numbering from 1.
 
         return new DateOnly(year, month, day);
     }
