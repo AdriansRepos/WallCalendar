@@ -38,7 +38,7 @@ try
 }
 catch (Exception ex)
 {
-    Console.WriteLine($"Nepodařilo se vytvořit kalendář: {ex.Message}");
+    Console.WriteLine($"Nepodařilo se vytvořit kalendář / Nepodarilo sa vytvoriť kalendár: {ex.Message}");
     return 1;
 }
 
