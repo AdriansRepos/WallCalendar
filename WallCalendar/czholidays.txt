@@ -12,4 +12,3 @@
 12	24	Štědrý den
 12	25	1. svátek vánoční
 12	26	2. svátek vánoční
-12	31	Silvestr

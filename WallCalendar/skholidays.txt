@@ -15,4 +15,4 @@
 12	24	Štedrý deň
 12	25	Prvý sviatok vianočný
 12	26	Druhý sviatok vianočný
-12	31	Silvester
+
