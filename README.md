@@ -15,8 +15,8 @@ Tento projekt je jednoduchá, ale praktická aplikace v jazyce **C# (.NET)** pro
 Aplikace využívá knihovnu **QuestPDF** pro vytváření profesionálně vypadajících dokumentů a umožňuje kombinovat:
 
 - fotografie pro jednotlivé měsíce,
-- státní svátky,
-- jmeniny,
+- státní svátky české, i slovenské,
+- jmeniny české, i slovenské,
 - vlastní události,
 - automaticky generovaný měsíční kalendář.
 
@@ -28,6 +28,7 @@ Výsledkem je vícestránkový PDF dokument připravený pro tisk.
 
 ### Generování kalendáře
 
+- Dvoujazyčná verze, možnost přepínání mezi českým a slovenským kalendářem
 - Automatické vytvoření kalendáře pro celý zadaný rok
 - Vytvoření úvodní titulní stránky s fotografií
 - Vytvoření samostatné fotografie pro každý měsíc
@@ -53,6 +54,7 @@ Výsledkem je vícestránkový PDF dokument připravený pro tisk.
 - Načítání svátků z externího textového souboru
 - Automatický výpočet pohyblivých velikonočních svátků:
   - Velký pátek
+  - Velikonoční neděle (Boží Hod velikonoční)
   - Velikonoční pondělí
 - Zvýraznění svátků červenou barvou
 
@@ -74,8 +76,8 @@ Výsledkem je vícestránkový PDF dokument připravený pro tisk.
 - Automatické doplnění dnů předchozího a následujícího měsíce
 - Zvýraznění víkendů
 - Zvýraznění svátků
-- České názvy měsíců
-- České názvy dnů v týdnu
+- České a slovenské názvy měsíců
+- České a slovenské názvy dnů v týdnu
 
 ---
 
@@ -149,8 +151,10 @@ WallCalendar/
 ├── CalendarLogic.cs
 ├── Program.cs
 ├── WallCalendar.csproj
-├── holidays.txt
-├── names.txt
+├── czholidays.txt
+├── skholidays.txt
+├── cznames.txt
+├── sknames.txt
 ├── events.txt
 ├── NuGet.Config
 ├── README.md
@@ -209,9 +213,9 @@ Obsahuje:
 ### Lokalizace
 
 - CultureInfo
-- cs-CZ kultura
-- Automatické české názvy měsíců
-- Automatické české názvy dnů
+- cs-CZ a sk-SK kultura
+- Automatické české a slovenské  názvy měsíců
+- Automatické a slovenské české názvy dnů
 
 ---
 
@@ -260,21 +264,19 @@ doc.GeneratePdfAndShow();
 - Jmeniny zobrazené v kalendářových polích
 - Události zvýrazněné modrou barvou
 - Podpora profesionálního tisku
+- Možnost nastavení jazyka a národní verze kalendáře (český/slovensky)
 
 ---
 
 ## Možná budoucí rozšíření
 
-- Podpora více jazyků
 - Export do PNG
 - Generování stolních kalendářů
 - Automatické načítání svátků z internetu
-- Podpora více zemí
 - Grafické uživatelské rozhraní (WPF)
 - Přidávání událostí přes GUI
 - Integrace s Outlook kalendářem
 - Podpora QR kódů
-- Automatické generování jmenin pro další státy
 
 ---
 
@@ -291,6 +293,11 @@ doc.GeneratePdfAndShow();
 - Automatický výpočet velikonočních svátků
 - Česká lokalizace
 - Generování profesionálního PDF pomocí QuestPDF
+
+**v1.1.0**
+
+- Doplněná slovenská lokalizace
+- Možnost přepínání mezi jazyky
 
 ---
 
@@ -322,8 +329,8 @@ This project is a simple yet practical application written in **C# (.NET)** desi
 The application utilizes the **QuestPDF** library to create professional-looking documents and allows for the integration of:
 
 - photos for individual months,
-- public holidays,
-- name days,
+- public holidays czech and slovak,
+- name days czech and slovak,
 - custom events,
 - an automatically generated monthly calendar.
 
@@ -333,6 +340,7 @@ The result is a multi-page PDF document ready for printing. ---
 
 ### Calendar Generation
 
+- Bilingual version, option to switch between Czech and Slovak calendars
 - Automatic creation of a calendar for the entire specified year
 - Creation of an introductory cover page with a photo
 - Creation of a separate photo for each month
@@ -358,6 +366,7 @@ The result is a multi-page PDF document ready for printing. ---
 - Loading of holidays from an external text file
 - Automatic calculation of movable Easter holidays:
 - Good Friday
+- Easter Sunday (Easter Day)
 - Easter Monday
 - Highlighting of holidays in red
 
@@ -379,8 +388,8 @@ The result is a multi-page PDF document ready for printing. ---
 - Automatic inclusion of days from the preceding and following months
 - Highlighting of weekends
 - Highlighting of public holidays
-- Czech labels months
-- Czech names for the days of the week
+- Czech and Slovaklabels months
+- Czech and Slovak names for the days of the week
 
 ---
 
@@ -454,8 +463,10 @@ WallCalendar/
 ├── CalendarLogic.cs
 ├── Program.cs
 ├── WallCalendar.csproj
-├── holidays.txt
-├── names.txt
+├── czholidays.txt
+├── skholidays.txt
+├── cznames.txt
+├── sknames.txt
 ├── events.txt
 ├── NuGet.Config
 ├── README.md
@@ -512,9 +523,9 @@ The core logic of the application. Includes:
 ### Localization
 
 - CultureInfo
-- cs-CZ culture
-- Automatic Czech month names
-- Automatic Czech day names
+- cs-CZ and sk-SK culture
+- Automatic Czech and Slovak month names
+- Automatic Czech and Slovak day names
 
 ---
 
@@ -555,6 +566,7 @@ doc.GeneratePdfAndShow();
 
 ## Features of the Generated Calendar
 
+- Option to set the language and national version of the calendar (Czech/Slovak)
 - Page format configurable in millimeters
 - Bleed settings available
 - Automatic adjustment of the number of rows based on the specific month
@@ -568,16 +580,13 @@ doc.GeneratePdfAndShow();
 
 ## Potential Future Enhancements
 
-- Multi-language support
 - Export to PNG
 - Generation of desk calendars
 - Automatic retrieval of public holidays from the internet
-- Support for multiple countries
 - Graphical User Interface (WPF)
 - Adding events via the GUI
 - Integration with Outlook Calendar
 - QR code support
-- Automatic generation of name days for other countries
 
 ---
 
@@ -589,6 +598,11 @@ doc.GeneratePdfAndShow();
 - PDF calendar generation
 - Photo support
 - Loading
+
+**v1.1.0**
+
+- Added Slovak localization
+- Option to switch between languages
 
 ---
 
