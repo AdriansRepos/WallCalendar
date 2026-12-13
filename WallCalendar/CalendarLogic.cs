@@ -22,6 +22,8 @@ public class CalendarLogic : IDocument
 
     public IEnumerable<CalendarItem> Events { get; set; } = [];
 
+    public string Language { get; set; } = "cs";
+
     public string? PictureFolder { get; set; }
 
     public int PageWidth { get; set; } = 297;
@@ -84,14 +86,17 @@ public class CalendarLogic : IDocument
     /// Holidays whose date changes every year (Good Friday and Easter Monday).
     /// They are calculated, so holidays.txt contains only fixed-date holidays.
     /// </summary>
-    private static IEnumerable<CalendarItem> GetMovableHolidays (int year)
+    private static IEnumerable<CalendarItem> GetMovableHolidays (int year, string lang)
     {
         var easterSunday = GetEasterSunday(year);
         var goodFriday = easterSunday.AddDays(-2);
         var easterMonday = easterSunday.AddDays(1);
 
-        yield return new CalendarItem(goodFriday.Month, goodFriday.Day, "Velký pátek");
-        yield return new CalendarItem(easterMonday.Month, easterMonday.Day, "Velikonoční pondělí");
+        string goodFridayName = lang == "sk" ? "Veľký piatok" : "Velký pátek";
+        string easterMondayName = lang == "sk" ? "Veľkonočný pondelok" : "Velikonoční pondělí";
+
+        yield return new CalendarItem(goodFriday.Month, goodFriday.Day, goodFridayName);
+        yield return new CalendarItem(easterMonday.Month, easterMonday.Day, easterMondayName);
     }
 
     /// <summary>
@@ -167,7 +172,7 @@ public class CalendarLogic : IDocument
         Console.WriteLine($"  Number of weeks: {numberOfWeeks}");
 
         // Materialize the items once for the whole page (they are searched for every day)
-        var holidays = this.Holidays.Concat(GetMovableHolidays(year)).ToList();
+        var holidays = this.Holidays.Concat(GetMovableHolidays(year, this.Language)).ToList();
         var names = this.Names.ToList();
         var events = this.Events.ToList();
 
