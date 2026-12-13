@@ -225,18 +225,15 @@ public class CalendarLogic : IDocument
                         .PaddingHorizontal(2, Unit.Millimetre);
 
                     // Format according to day properties
-                    if (isExtraDay && isHoliday)
+                    if (isHoliday)
                     {
-                        cell = cell.DefaultTextStyle(style => style.FontColor(Color.FromHex("#F0A8A8")));
+                        var holidayColor = isExtraDay ? "#F0A8A8" : "#FF0000";
+                        cell = cell.DefaultTextStyle(style => style.FontColor(Color.FromHex(holidayColor)));
                     }
                     else if (isExtraDay)
                     {
                         cell = cell.DefaultTextStyle(style => style.FontColor(Color.FromHex("#ccc")));
                     }
-                    else if (isHoliday)
-                    {
-                        cell = cell.DefaultTextStyle(style => style.FontColor(Color.FromHex("#FF0000")));                    
-                    }                    
 
                     cell.Column(c =>
                     {
