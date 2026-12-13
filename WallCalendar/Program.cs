@@ -14,8 +14,8 @@ try
 {
     var doc = new CalendarLogic
     {
-        Holidays = CalendarLogic.LoadCalendarItemsFromFile("holidays.txt"),
-        Names = CalendarLogic.LoadCalendarItemsFromFile("names.txt"),
+        Holidays = CalendarLogic.LoadCalendarItemsFromFile("czholidays.txt"),
+        Names = CalendarLogic.LoadCalendarItemsFromFile("cznames.txt"),
         Events = CalendarLogic.LoadCalendarItemsFromFile("events.txt"),
         PictureFolder = "pictures",
         Bleed = 0
