@@ -4,7 +4,7 @@
 1	3	Radmila, Radomil
 1	4	Diana
 1	5	Dalimil
-1	6	Kašpar, Melichar, Baltazar
+1	6	Tři králové (Zjevení Páně)
 1	7	Vilma
 1	8	Čestmír
 1	9	Vladan, Valtr
